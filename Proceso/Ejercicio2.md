@@ -26,7 +26,7 @@ Utilities: TeamViewer 15 (compartir pantalla, por ejemplo, con el servicio de IT
 
 Tras esto, haremos clic en "Get Your Ninite" y comenzará la descarga.
 
-(img Paso8)
+![paso8](../img/Paso8.png)
 
 Una vez descargado, solo tendremos que lanzar el ejecutable descargado y comenzará la instalación del software seleccionado anteriormente.
 
@@ -34,7 +34,7 @@ Se irá instalando cada programa en segundo plano, sin preguntarte nada (sin cli
 
 Una vez finalizado, verás el mensaje "Finished". 
 
-(img Paso9)
+![paso9](../img/Paso9.png)
 
 **Justificación Técnica sobre la eleccion de ninite para automatizar la instalacion de software:**
 
