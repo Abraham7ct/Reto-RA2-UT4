@@ -6,7 +6,7 @@ En esta primera parte del proyecto, vamos instalar el Sistema Operativo Windows 
 
 En este primer paso vamos a descargar desde la pagina oficial de windows (https://www.microsoft.com/es-es/software-download/windows11) la imagen de disco (ISO) de windows 11 para dispositivos x64 
 
-(img Paso1)
+![paso1](../../Paso1.png)
 
 Hacemos clic en descargar ahora, seleccionamos nuestro idioma y pulsamos el boton de "64 bit Descargar" y listo.
 
