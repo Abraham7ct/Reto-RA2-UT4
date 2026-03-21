@@ -51,16 +51,14 @@ Después seleccionamos el espacio sin asignar de 80 GB y clic en Siguiente. Come
 
 (img Paso5)
 
+
 **4.- Configuración de usuarios (1Admin y 1Usuario estándar)**
 
 1. Crear el Usuario Administrador (Durante la instalación)
-Cuando Windows te pregunte "¿Quién va a usar este equipo?", crea el primero:
 
-Nombre: Admin_Sistema.
+Por defecto, el primer usuario creado en la instalación siempre es Administrador.
 
-Contraseña: Pon una segura y rellena las preguntas de seguridad.
-
-Nota: Por defecto, el primer usuario creado en la instalación siempre es Administrador.
+(img Paso6)
 
 2. Crear el Usuario Estándar (Desde Windows ya instalado)
    
@@ -72,11 +70,13 @@ Haz clic en Agregar cuenta.
 
 Selecciona "No tengo los datos de inicio de sesión de esta persona" y luego "Agregar un usuario sin cuenta Microsoft".
 
-Nombre: Empleado_Ventas (por ejemplo).
+Nombre: Empleado.
 
 Contraseña: Empresa2024* (o similar).
 
 Verificación de tipo de cuenta: Por defecto, Windows crea los nuevos usuarios como Usuario Estándar.
+
+(imgPaso7)
 
 
 
