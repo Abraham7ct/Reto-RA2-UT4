@@ -15,7 +15,7 @@ Hacemos clic en descargar ahora, seleccionamos nuestro idioma y pulsamos el boto
 
 Una vez descargado, abrimos VirtualBox y hacemos clic en "Nueva" para añadir la ISO que acabamos de descargar y configurar los recursos asignados a la maquina:
 
-(img Paso2)
+![paso2](../img/Paso2.png)
 
 En este caso vamos a asignarle a la MaquinaVirtual los siguientes recursos: 
 
@@ -25,7 +25,7 @@ Primero, en el apartado "Specify virtual hardware" asignaremos RAM y CPU:
 
 **-CPU:** 2 núcleos (Para evitar cuellos de botella en procesos de fondo). También marcaremos la opción de Use EFI.
 
-(img Paso3)
+![paso3](../img/Paso3.png)
 
 En "Specify virtual Hard Disk", seleccionamos la opcion Create New Virtual Hard Disk
 
@@ -45,11 +45,11 @@ Clave de producto: Haz clic en "No tengo clave de producto".
 
 Elegiremos windows 11 pro, que es la version mas optima para empresa
 
-(img Paso4)
+![paso4](../img/Paso4.png)
 
 Después seleccionamos el espacio sin asignar de 80 GB y clic en Siguiente. Comenzará la instalación del SO.
 
-(img Paso5)
+![paso5](../img/Paso5.png)
 
 
 **4.- Configuración de usuarios (1Admin y 1Usuario estándar)**
@@ -58,7 +58,7 @@ Después seleccionamos el espacio sin asignar de 80 GB y clic en Siguiente. Come
 
 Por defecto, el primer usuario creado en la instalación siempre es Administrador.
 
-(img Paso6)
+![paso6](../img/Paso6.png)
 
 2. Crear el Usuario Estándar (Desde Windows ya instalado)
    
@@ -76,7 +76,7 @@ Contraseña: Empresa2024* (o similar).
 
 Verificación de tipo de cuenta: Por defecto, Windows crea los nuevos usuarios como Usuario Estándar.
 
-(imgPaso7)
+![paso7](../img/Paso7.png)
 
 
 
